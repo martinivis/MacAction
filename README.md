@@ -28,8 +28,10 @@ MacAction
 │   README.md
 │   AnimLabel
 │   └───executables
+|   KeypointTracking
 |   MotionCapture
-│   └───executables    
+│   └───executables
+|   Retargeting    
 │   UncannyValley
 └───data
 │   └───AnimLabel
@@ -82,6 +84,17 @@ _generate_animations.py_: Creates matplotlib animations for visualization of the
 _EyeFixationAnalysis.ipynb_: A jupyter notebook that loads all data from the experiment, processes or pre-loads the processed data, and generates the plots of the paper
 
 
+# Acknowledgements
+
+This repository builds upon and interfaces with several open-source markerless motion capture and pose estimation frameworks. In particular, parts of the keypoint tracking and motion capture workflow make use of **DeepLabCut (DLC)**, **Anipose**, and **DANNCE**. We gratefully acknowledge the authors and maintainers of these projects.
+
+* DeepLabCut: https://github.com/DeepLabCut/DeepLabCut
+* Anipose: https://github.com/lambdaloop/anipose
+* DANNCE: https://github.com/spoonsso/dannce
+
+Please refer to the respective repositories and publications for installation instructions, documentation, licensing information, and citation guidelines.
+
+
 # Citing
 If you find the code useful for your research, please consider citing the following paper:
 
@@ -96,3 +109,4 @@ If you find the code useful for your research, please consider citing the follow
 	eprint = {https://www.biorxiv.org/content/early/2024/04/08/2024.01.29.577734.full.pdf},
 	journal = {bioRxiv}
 }
+```
