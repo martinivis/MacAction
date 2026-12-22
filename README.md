@@ -1,7 +1,9 @@
 # MacAction
 Repository containing code for the paper: 
-MacAction: Realistic 3D macaque body animation based on multi-camera markerless motion capture
-https://www.biorxiv.org/content/10.1101/2024.01.29.577734v2
+
+**Realistic monkey body animation reveals an uncanny valley in macaque body perception**
+https://doi.org/10.1371/journal.pbio.3003880
+
 
 
 ## Installation
