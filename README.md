@@ -1,7 +1,5 @@
 # MacAction
-Repository containing code for the paper: 
-
-**Realistic monkey body animation reveals an uncanny valley in macaque body perception**
+Repository containing code for the paper: **Realistic monkey body animation reveals an uncanny valley in macaque body perception**
 https://doi.org/10.1371/journal.pbio.3003880
 
 
