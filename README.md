@@ -86,13 +86,16 @@ _EyeFixationAnalysis.ipynb_: A jupyter notebook that loads all data from the exp
 If you find the code useful for your research, please consider citing the following paper:
 
 ```bibtex
-@article {Martini2024.01.29.577734,
-	author = {Lucas M. Martini and Anna Bogn{\'a}r and Rufin Vogels and Martin A. Giese},
-	title = {MacAction: Realistic 3D macaque body animation based on multi-camera markerless motion capture},
-	year = {2024},
-	doi = {10.1101/2024.01.29.577734},
-	publisher = {Cold Spring Harbor Laboratory},
-	URL = {https://www.biorxiv.org/content/early/2024/04/08/2024.01.29.577734},
-	eprint = {https://www.biorxiv.org/content/early/2024/04/08/2024.01.29.577734.full.pdf},
-	journal = {bioRxiv}
+@article{10.1371/journal.pbio.3003880,
+    doi = {10.1371/journal.pbio.3003880},
+    author = {Martini, Lucas M. AND Bognár, Anna AND Vogels, Rufin AND Giese, Martin A.},
+    journal = {PLOS Biology},
+    publisher = {Public Library of Science},
+    title = {Realistic monkey body animation reveals an uncanny valley in macaque body perception},
+    year = {2026},
+    month = {07},
+    volume = {24},
+    url = {https://doi.org/10.1371/journal.pbio.3003880},
+    pages = {1-24},
+    number = {7},
 }
