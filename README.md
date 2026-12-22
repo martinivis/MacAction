@@ -20,7 +20,7 @@ conda env create -f environment.yml
 
 ## Data
 To run code examples, please first download the data 
-[here](https://fdat.uni-tuebingen.de/records/rpk9s-1rg22?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6ImFmODc2ZDNlLTBhNDAtNDVkZS04NTFiLWE1N2E3ZjNlZWFhMCIsImRhdGEiOnt9LCJyYW5kb20iOiJjMWU4NGNlZDZkMDRhOTU5ODdiMGY5NzBlYzVlNjhiYSJ9.I4jLvI537qRFFcO1Msb8eQs_5T2VBo2Bbx_f8oPeCE59DpqDLiATtiRFUmB3pDOSH6UhytR610_5Pn5kPiG3rQ)
+[here](https://fdat.uni-tuebingen.de/records/rpk9s-1rg22?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6ImFmODc2ZDNlLTBhNDAtNDVkZS04NTFiLWE1N2E3ZjNlZWFhMCIsImRhdGEiOnt9LCJyYW5kb20iOiJjMWU4NGNlZDZkMDRhOTU5ODdiMGY5NzBlYzVlNjhiYSJ9.I4jLvI537qRFFcO1Msb8eQs_5T2VBo2Bbx_f8oPeCE59DpqDLiATtiRFUmB3pDOSH6UhytR610_5Pn5kPiG3rQ) (or if not available via this [mirror](https://nx115578.your-storageshare.de/s/AEHHT6TGT2nEMNm))
 and put the data in a root-folder **data** in this project.
 
 ```
@@ -83,6 +83,8 @@ _generate_animations.py_: Creates matplotlib animations for visualization of the
 ## UncannyValley
 _EyeFixationAnalysis.ipynb_: A jupyter notebook that loads all data from the experiment, processes or pre-loads the processed data, and generates the plots of the paper
 
+# Supporting Information
+In addition to this repository, you can find additional data and statistical testing at [Zenodo](https://doi.org/10.5281/zenodo.20490287) (or if not available via this [mirror](https://nx115578.your-storageshare.de/s/9m9s2PpJFJ2Enxq)) that contains: retargeting scripts for Maya, protocols for 3D scene generation, labeled data used to train the keypoint tracking algorithms, and materials for the low-level visual feature analyses.
 
 # Acknowledgements
 
@@ -99,14 +101,17 @@ Please refer to the respective repositories and publications for installation in
 If you find the code useful for your research, please consider citing the following paper:
 
 ```bibtex
-@article {Martini2024.01.29.577734,
-	author = {Lucas M. Martini and Anna Bogn{\'a}r and Rufin Vogels and Martin A. Giese},
-	title = {MacAction: Realistic 3D macaque body animation based on multi-camera markerless motion capture},
-	year = {2024},
-	doi = {10.1101/2024.01.29.577734},
-	publisher = {Cold Spring Harbor Laboratory},
-	URL = {https://www.biorxiv.org/content/early/2024/04/08/2024.01.29.577734},
-	eprint = {https://www.biorxiv.org/content/early/2024/04/08/2024.01.29.577734.full.pdf},
-	journal = {bioRxiv}
+@article{10.1371/journal.pbio.3003880,
+    doi = {10.1371/journal.pbio.3003880},
+    author = {Martini, Lucas M. AND Bognár, Anna AND Vogels, Rufin AND Giese, Martin A.},
+    journal = {PLOS Biology},
+    publisher = {Public Library of Science},
+    title = {Realistic monkey body animation reveals an uncanny valley in macaque body perception},
+    year = {2026},
+    month = {07},
+    volume = {24},
+    url = {https://doi.org/10.1371/journal.pbio.3003880},
+    pages = {1-24},
+    number = {7},
 }
 ```
