@@ -81,6 +81,8 @@ _generate_animations.py_: Creates matplotlib animations for visualization of the
 ## UncannyValley
 _EyeFixationAnalysis.ipynb_: A jupyter notebook that loads all data from the experiment, processes or pre-loads the processed data, and generates the plots of the paper
 
+# Supporting Information
+In addition to this repository, you can find additional data and statistical testing at [Zenodo](https://doi.org/10.5281/zenodo.20490287) (or if not available via this [mirror](https://nx115578.your-storageshare.de/s/9m9s2PpJFJ2Enxq)) that contains: retargeting scripts for Maya, protocols for 3D scene generation, labeled data used to train the keypoint tracking algorithms, and materials for the low-level visual feature analyses.
 
 # Citing
 If you find the code useful for your research, please consider citing the following paper:
